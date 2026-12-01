@@ -13,7 +13,7 @@ default = ["console_error_panic_hook"]
 [dependencies]
 wasm-bindgen = "0.2.84"
 
-qrcode = "0.14"
+qrcode = "0.15"
 image = {version = "0.25"}
 base64 = "0.23"
 
